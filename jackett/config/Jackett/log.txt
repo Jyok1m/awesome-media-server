@@ -1,0 +1,274 @@
+2025-11-03 09:13:46.0729 Info Starting Jackett v0.24.244
+2025-11-03 09:13:46.2946 Info Environment version: 9.0.10 (/app/Jackett/)
+2025-11-03 09:13:46.2971 Info OS version: Unix 6.1.0.37 (64bit OS) (64bit process)
+2025-11-03 09:13:46.2971 Info Jackett variant: CoreLinuxMuslArm64
+2025-11-03 09:13:46.2971 Info File /etc/issue: Welcome to Alpine Linux 3.22
+2025-11-03 09:13:46.2971 Info Running in Docker: Yes (image build: v0.24.244-ls204)
+2025-11-03 09:13:46.2971 Info ThreadPool MaxThreads: 32767 workerThreads, 1000 completionPortThreads
+2025-11-03 09:13:46.2971 Info App config/log directory: /config/Jackett
+2025-11-03 09:13:46.2971 Info Using proxy: Disabled
+2025-11-03 09:13:46.2971 Info Using FlareSolverr: No
+2025-11-03 09:13:46.2998 Info Using HTTP Client: HttpWebClient2
+2025-11-03 09:13:46.2998 Info Loading Native indexers ...
+2025-11-03 09:13:46.3180 Info Loaded 74 Native indexers.
+2025-11-03 09:13:46.3180 Info Loading Cardigann indexers from: /config/cardigann/definitions/, /etc/xdg/cardigan/definitions/, /app/Jackett/Definitions
+2025-11-03 09:13:47.4944 Info Loaded 524 Cardigann indexers.
+2025-11-03 09:13:47.4944 Info Loaded 598 indexers in total
+2025-11-03 09:13:47.4973 Info Adding aggregate indexer ('all' indexer) ...
+2025-11-03 09:13:47.5006 Info Adding filter indexer ('type:public' indexer) ...
+2025-11-03 09:13:47.5037 Info Adding filter indexer ('type:private' indexer) ...
+2025-11-03 09:13:47.5037 Info Adding filter indexer ('type:semi-public' indexer) ...
+2025-11-03 09:13:47.5637 Warn No XML encryptor configured. Key {70338223-bab0-4984-95e3-600de89af5f3} may be persisted to storage in unencrypted form.
+2025-11-03 09:13:47.5894 Info Jackett startup finished in 1.643 s
+2025-11-03 09:21:51.4573 Info Jackett stopped
+2025-11-03 09:22:36.8289 Info Starting Jackett v0.24.244
+2025-11-03 09:22:37.0224 Info Environment version: 9.0.10 (/app/Jackett/)
+2025-11-03 09:22:37.0245 Info OS version: Unix 6.1.0.37 (64bit OS) (64bit process)
+2025-11-03 09:22:37.0245 Info Jackett variant: CoreLinuxMuslArm64
+2025-11-03 09:22:37.0245 Info File /etc/issue: Welcome to Alpine Linux 3.22
+2025-11-03 09:22:37.0245 Info Running in Docker: Yes (image build: v0.24.244-ls204)
+2025-11-03 09:22:37.0245 Info ThreadPool MaxThreads: 32767 workerThreads, 1000 completionPortThreads
+2025-11-03 09:22:37.0245 Info App config/log directory: /config/Jackett
+2025-11-03 09:22:37.0245 Info Using proxy: Disabled
+2025-11-03 09:22:37.0245 Info Using FlareSolverr: No
+2025-11-03 09:22:37.0245 Info Using HTTP Client: HttpWebClient2
+2025-11-03 09:22:37.0282 Info Loading Native indexers ...
+2025-11-03 09:22:37.0388 Info Loaded 74 Native indexers.
+2025-11-03 09:22:37.0388 Info Loading Cardigann indexers from: /config/cardigann/definitions/, /etc/xdg/cardigan/definitions/, /app/Jackett/Definitions
+2025-11-03 09:22:38.4490 Info Loaded 524 Cardigann indexers.
+2025-11-03 09:22:38.4490 Info Loaded 598 indexers in total
+2025-11-03 09:22:38.4526 Info Adding aggregate indexer ('all' indexer) ...
+2025-11-03 09:22:38.4560 Info Adding filter indexer ('type:public' indexer) ...
+2025-11-03 09:22:38.4560 Info Adding filter indexer ('type:private' indexer) ...
+2025-11-03 09:22:38.4560 Info Adding filter indexer ('type:semi-public' indexer) ...
+2025-11-03 09:22:38.5329 Info Jackett startup finished in 1.846 s
+2025-11-03 09:33:55.4817 Info Adding aggregate indexer ('all' indexer) ...
+2025-11-03 09:33:55.4817 Info Adding filter indexer ('type:public' indexer) ...
+2025-11-03 09:33:55.4817 Info Adding filter indexer ('type:private' indexer) ...
+2025-11-03 09:33:55.4817 Info Adding filter indexer ('type:semi-public' indexer) ...
+2025-11-03 09:33:55.9866 Info Restarting webhost due to configuration change
+2025-11-03 09:33:55.9889 Info Restart of the web application host (not process) initiated
+2025-11-03 09:33:56.0125 Info Jackett stopped
+2025-11-03 09:33:56.9791 Info Environment version: 9.0.10 (/app/Jackett/)
+2025-11-03 09:33:56.9791 Info OS version: Unix 6.1.0.37 (64bit OS) (64bit process)
+2025-11-03 09:33:56.9799 Info Jackett variant: CoreLinuxMuslArm64
+2025-11-03 09:33:56.9799 Info File /etc/issue: Welcome to Alpine Linux 3.22
+2025-11-03 09:33:56.9799 Info Running in Docker: Yes (image build: v0.24.244-ls204)
+2025-11-03 09:33:56.9799 Info ThreadPool MaxThreads: 32767 workerThreads, 1000 completionPortThreads
+2025-11-03 09:33:56.9799 Info App config/log directory: /config/Jackett
+2025-11-03 09:33:56.9799 Info Using proxy: Disabled
+2025-11-03 09:33:56.9799 Info Using FlareSolverr: No
+2025-11-03 09:33:56.9799 Info Using HTTP Client: HttpWebClient2
+2025-11-03 09:33:56.9799 Info Loading Native indexers ...
+2025-11-03 09:33:56.9918 Info Loaded 74 Native indexers.
+2025-11-03 09:33:56.9918 Info Loading Cardigann indexers from: /config/cardigann/definitions/, /etc/xdg/cardigan/definitions/, /app/Jackett/Definitions
+2025-11-03 09:33:57.3468 Info Loaded 524 Cardigann indexers.
+2025-11-03 09:33:57.3468 Info Loaded 598 indexers in total
+2025-11-03 09:33:57.3479 Info Adding aggregate indexer ('all' indexer) ...
+2025-11-03 09:33:57.3479 Info Adding filter indexer ('type:public' indexer) ...
+2025-11-03 09:33:57.3479 Info Adding filter indexer ('type:private' indexer) ...
+2025-11-03 09:33:57.3479 Info Adding filter indexer ('type:semi-public' indexer) ...
+2025-11-03 09:33:57.3570 Info Jackett startup finished in 680.674 s
+2025-11-03 09:34:14.9406 Info Manual search in  for the birds => Found 0 releases [2ms]
+2025-11-03 09:35:35.2288 Info Manual search in BitSearch => Found 19 releases [358ms]
+2025-11-03 09:35:40.4835 Info Manual search in BitSearch for the birds => Found 20 releases [1045ms]
+2025-11-03 09:37:47.8787 Info Manual search in BitSearch for hawaii => Found 20 releases [745ms]
+2025-11-03 09:40:18.0825 Error System.Exception: Blackhole directory does not exist
+
+[v0.24.244.0] System.Exception: Blackhole directory does not exist
+   at Jackett.Server.Controllers.ServerConfigurationController.UpdateConfig(ServerConfig config) in ./Jackett.Server/Controllers/ServerConfigurationController.cs:line 253
+   at lambda_method567(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Jackett.Server.Middleware.CustomExceptionHandler.Invoke(HttpContext httpContext) in ./Jackett.Server/Middleware/CustomExceptionHandler.cs:line 26
+
+2025-11-03 09:40:21.4095 Error System.Exception: Blackhole directory does not exist
+
+[v0.24.244.0] System.Exception: Blackhole directory does not exist
+   at Jackett.Server.Controllers.ServerConfigurationController.UpdateConfig(ServerConfig config) in ./Jackett.Server/Controllers/ServerConfigurationController.cs:line 253
+   at lambda_method567(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Jackett.Server.Middleware.CustomExceptionHandler.Invoke(HttpContext httpContext) in ./Jackett.Server/Middleware/CustomExceptionHandler.cs:line 26
+
+2025-11-03 09:40:21.4245 Error System.Exception: Blackhole directory does not exist
+
+[v0.24.244.0] System.Exception: Blackhole directory does not exist
+   at Jackett.Server.Controllers.ServerConfigurationController.UpdateConfig(ServerConfig config) in ./Jackett.Server/Controllers/ServerConfigurationController.cs:line 253
+   at lambda_method567(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Jackett.Server.Middleware.CustomExceptionHandler.Invoke(HttpContext httpContext) in ./Jackett.Server/Middleware/CustomExceptionHandler.cs:line 26
+
+2025-11-03 09:40:21.4405 Error System.Exception: Blackhole directory does not exist
+
+[v0.24.244.0] System.Exception: Blackhole directory does not exist
+   at Jackett.Server.Controllers.ServerConfigurationController.UpdateConfig(ServerConfig config) in ./Jackett.Server/Controllers/ServerConfigurationController.cs:line 253
+   at lambda_method567(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Jackett.Server.Middleware.CustomExceptionHandler.Invoke(HttpContext httpContext) in ./Jackett.Server/Middleware/CustomExceptionHandler.cs:line 26
+
+2025-11-03 09:41:27.8060 Info Jackett stopped
+2025-11-03 09:41:31.4109 Info Starting Jackett v0.24.244
+2025-11-03 09:41:31.6168 Info Environment version: 9.0.10 (/app/Jackett/)
+2025-11-03 09:41:31.6168 Info OS version: Unix 6.1.0.37 (64bit OS) (64bit process)
+2025-11-03 09:41:31.6202 Info Jackett variant: CoreLinuxMuslArm64
+2025-11-03 09:41:31.6202 Info File /etc/issue: Welcome to Alpine Linux 3.22
+2025-11-03 09:41:31.6202 Info Running in Docker: Yes (image build: v0.24.244-ls204)
+2025-11-03 09:41:31.6202 Info ThreadPool MaxThreads: 32767 workerThreads, 1000 completionPortThreads
+2025-11-03 09:41:31.6202 Info App config/log directory: /config/Jackett
+2025-11-03 09:41:31.6202 Info Using proxy: Disabled
+2025-11-03 09:41:31.6202 Info Using FlareSolverr: No
+2025-11-03 09:41:31.6202 Info Using HTTP Client: HttpWebClient2
+2025-11-03 09:41:31.6202 Info Loading Native indexers ...
+2025-11-03 09:41:31.6340 Info Loaded 74 Native indexers.
+2025-11-03 09:41:31.6340 Info Loading Cardigann indexers from: /config/cardigann/definitions/, /etc/xdg/cardigan/definitions/, /app/Jackett/Definitions
+2025-11-03 09:41:33.2156 Info Loaded 524 Cardigann indexers.
+2025-11-03 09:41:33.2158 Info Loaded 598 indexers in total
+2025-11-03 09:41:33.2158 Info Adding aggregate indexer ('all' indexer) ...
+2025-11-03 09:41:33.2209 Info Adding filter indexer ('type:public' indexer) ...
+2025-11-03 09:41:33.2209 Info Adding filter indexer ('type:private' indexer) ...
+2025-11-03 09:41:33.2209 Info Adding filter indexer ('type:semi-public' indexer) ...
+2025-11-03 09:41:33.3031 Info Jackett startup finished in 2.008 s
+2025-11-03 09:42:43.1654 Info Manual search in BitSearch for ncis => Found 20 releases [837ms]
+2025-11-03 09:57:51.6176 Info Manual search in BitSearch for ncis => Found 20 releases (from cache) [5ms]
+2025-11-03 09:58:30.3232 Info Manual search in BitSearch for ncis => Found 20 releases (from cache) [1ms]
+2025-11-03 09:58:36.6565 Info Manual search in BitSearch for ncis => Found 20 releases (from cache) [1ms]
+2025-11-03 09:59:09.8838 Info Manual search in BitSearch for ncis => Found 20 releases (from cache) [1ms]
+2025-11-03 10:00:10.5832 Info Manual search in BitSearch for ncis => Found 20 releases (from cache) [2ms]
+2025-11-03 10:00:53.0451 Info Jackett stopped
+2025-11-03 10:01:19.6958 Info Starting Jackett v0.24.244
+2025-11-03 10:01:20.0388 Info Environment version: 9.0.10 (/app/Jackett/)
+2025-11-03 10:01:20.0412 Info OS version: Unix 6.1.0.37 (64bit OS) (64bit process)
+2025-11-03 10:01:20.0412 Info Jackett variant: CoreLinuxMuslArm64
+2025-11-03 10:01:20.0412 Info File /etc/issue: Welcome to Alpine Linux 3.22
+2025-11-03 10:01:20.0412 Info Running in Docker: Yes (image build: v0.24.244-ls204)
+2025-11-03 10:01:20.0412 Info ThreadPool MaxThreads: 32767 workerThreads, 1000 completionPortThreads
+2025-11-03 10:01:20.0412 Info App config/log directory: /config/Jackett
+2025-11-03 10:01:20.0412 Info Using proxy: Disabled
+2025-11-03 10:01:20.0412 Info Using FlareSolverr: No
+2025-11-03 10:01:20.0441 Info Using HTTP Client: HttpWebClient2
+2025-11-03 10:01:20.0441 Info Loading Native indexers ...
+2025-11-03 10:01:20.0889 Info Loaded 74 Native indexers.
+2025-11-03 10:01:20.0889 Info Loading Cardigann indexers from: /config/cardigann/definitions/, /etc/xdg/cardigan/definitions/, /app/Jackett/Definitions
+2025-11-03 10:01:21.7685 Info Loaded 524 Cardigann indexers.
+2025-11-03 10:01:21.7685 Info Loaded 598 indexers in total
+2025-11-03 10:01:21.7720 Info Adding aggregate indexer ('all' indexer) ...
+2025-11-03 10:01:21.7720 Info Adding filter indexer ('type:public' indexer) ...
+2025-11-03 10:01:21.7720 Info Adding filter indexer ('type:private' indexer) ...
+2025-11-03 10:01:21.7720 Info Adding filter indexer ('type:semi-public' indexer) ...
+2025-11-03 10:01:21.8754 Info Jackett startup finished in 2.401 s
+2025-11-03 10:01:26.3692 Info Manual search in BitSearch for ncis => Found 20 releases [626ms]
+2025-11-03 10:07:19.1552 Info Jackett stopped
+2025-11-03 10:08:39.3601 Info Starting Jackett v0.24.244
+2025-11-03 10:08:39.6053 Info Environment version: 9.0.10 (/app/Jackett/)
+2025-11-03 10:08:39.6098 Info OS version: Unix 6.1.0.37 (64bit OS) (64bit process)
+2025-11-03 10:08:39.6122 Info Jackett variant: CoreLinuxMuslArm64
+2025-11-03 10:08:39.6122 Info File /etc/issue: Welcome to Alpine Linux 3.22
+2025-11-03 10:08:39.6122 Info Running in Docker: Yes (image build: v0.24.244-ls204)
+2025-11-03 10:08:39.6122 Info ThreadPool MaxThreads: 32767 workerThreads, 1000 completionPortThreads
+2025-11-03 10:08:39.6122 Info App config/log directory: /config/Jackett
+2025-11-03 10:08:39.6122 Info Using proxy: Disabled
+2025-11-03 10:08:39.6122 Info Using FlareSolverr: No
+2025-11-03 10:08:39.6122 Info Using HTTP Client: HttpWebClient2
+2025-11-03 10:08:39.6172 Info Loading Native indexers ...
+2025-11-03 10:08:39.6317 Info Loaded 74 Native indexers.
+2025-11-03 10:08:39.6390 Info Loading Cardigann indexers from: /config/cardigann/definitions/, /etc/xdg/cardigan/definitions/, /app/Jackett/Definitions
+2025-11-03 10:08:41.3099 Info Loaded 524 Cardigann indexers.
+2025-11-03 10:08:41.3099 Info Loaded 598 indexers in total
+2025-11-03 10:08:41.3135 Info Adding aggregate indexer ('all' indexer) ...
+2025-11-03 10:08:41.3135 Info Adding filter indexer ('type:public' indexer) ...
+2025-11-03 10:08:41.3135 Info Adding filter indexer ('type:private' indexer) ...
+2025-11-03 10:08:41.3135 Info Adding filter indexer ('type:semi-public' indexer) ...
+2025-11-03 10:08:41.4121 Info Jackett startup finished in 2.158 s
+2025-11-03 10:08:42.6039 Info Manual search in BitSearch for ncis => Found 20 releases [338ms]
+2025-11-03 10:08:50.6639 Info Jackett stopped
+2025-11-03 10:13:20.6154 Info Starting Jackett v0.24.244
+2025-11-03 10:13:20.8879 Info Environment version: 9.0.10 (/app/Jackett/)
+2025-11-03 10:13:20.8930 Info OS version: Unix 6.1.0.37 (64bit OS) (64bit process)
+2025-11-03 10:13:20.8930 Info Jackett variant: CoreLinuxMuslArm64
+2025-11-03 10:13:20.8930 Info File /etc/issue: Welcome to Alpine Linux 3.22
+2025-11-03 10:13:20.8930 Info Running in Docker: Yes (image build: v0.24.244-ls204)
+2025-11-03 10:13:20.8930 Info ThreadPool MaxThreads: 32767 workerThreads, 1000 completionPortThreads
+2025-11-03 10:13:20.8930 Info App config/log directory: /config/Jackett
+2025-11-03 10:13:20.8958 Info Using proxy: Disabled
+2025-11-03 10:13:20.8958 Info Using FlareSolverr: No
+2025-11-03 10:13:20.8958 Info Using HTTP Client: HttpWebClient2
+2025-11-03 10:13:20.8958 Info Loading Native indexers ...
+2025-11-03 10:13:20.9118 Info Loaded 74 Native indexers.
+2025-11-03 10:13:20.9118 Info Loading Cardigann indexers from: /config/cardigann/definitions/, /etc/xdg/cardigan/definitions/, /app/Jackett/Definitions
+2025-11-03 10:13:22.4149 Info Loaded 524 Cardigann indexers.
+2025-11-03 10:13:22.4149 Info Loaded 598 indexers in total
+2025-11-03 10:13:22.4195 Info Adding aggregate indexer ('all' indexer) ...
+2025-11-03 10:13:22.4215 Info Adding filter indexer ('type:public' indexer) ...
+2025-11-03 10:13:22.4215 Info Adding filter indexer ('type:private' indexer) ...
+2025-11-03 10:13:22.4215 Info Adding filter indexer ('type:semi-public' indexer) ...
+2025-11-03 10:13:22.5893 Info Jackett startup finished in 2.083 s
+2025-11-03 10:16:11.6016 Info Jackett stopped
+2025-11-03 10:36:32.8327 Info Starting Jackett v0.24.244
+2025-11-03 10:36:33.0358 Info Environment version: 9.0.10 (/app/Jackett/)
+2025-11-03 10:36:33.0358 Info OS version: Unix 6.1.0.37 (64bit OS) (64bit process)
+2025-11-03 10:36:33.0358 Info Jackett variant: CoreLinuxMuslArm64
+2025-11-03 10:36:33.0358 Info File /etc/issue: Welcome to Alpine Linux 3.22
+2025-11-03 10:36:33.0393 Info Running in Docker: Yes (image build: v0.24.244-ls204)
+2025-11-03 10:36:33.0393 Info ThreadPool MaxThreads: 32767 workerThreads, 1000 completionPortThreads
+2025-11-03 10:36:33.0393 Info App config/log directory: /config/Jackett
+2025-11-03 10:36:33.0393 Info Using proxy: Disabled
+2025-11-03 10:36:33.0393 Info Using FlareSolverr: No
+2025-11-03 10:36:33.0393 Info Using HTTP Client: HttpWebClient2
+2025-11-03 10:36:33.0393 Info Loading Native indexers ...
+2025-11-03 10:36:33.0591 Info Loaded 74 Native indexers.
+2025-11-03 10:36:33.0601 Info Loading Cardigann indexers from: /config/cardigann/definitions/, /etc/xdg/cardigan/definitions/, /app/Jackett/Definitions
+2025-11-03 10:36:34.3742 Info Loaded 524 Cardigann indexers.
+2025-11-03 10:36:34.3742 Info Loaded 598 indexers in total
+2025-11-03 10:36:34.3775 Info Adding aggregate indexer ('all' indexer) ...
+2025-11-03 10:36:34.3792 Info Adding filter indexer ('type:public' indexer) ...
+2025-11-03 10:36:34.3792 Info Adding filter indexer ('type:private' indexer) ...
+2025-11-03 10:36:34.3792 Info Adding filter indexer ('type:semi-public' indexer) ...
+2025-11-03 10:36:34.4802 Info Jackett startup finished in 1.733 s
+2025-11-03 10:37:11.5451 Info Jackett stopped

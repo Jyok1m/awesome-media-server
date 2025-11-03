@@ -1,0 +1,53 @@
+services:
+  jackett:
+    image: linuxserver/jackett:0.24.244
+    container_name: jackett
+    environment:
+      - PUID=1000 # identifie le user
+      - PGID=1000 # identifie la session
+      - TZ=Etc/UTC
+      - AUTO_UPDATE=true #optional (documentation)
+      - RUN_OPTS= #optional (documentation)
+    volumes:
+      - /home/engineer/setup/awesome-media-server/jackett/config:/config # bind pour la config
+      - /home/engineer/setup/awesome-media-server/media:/downloads # bind pour les téléchargements. Utilisé aussi (/downloads) pour le auto-add.
+    ports:
+      - 9117:9117 # Port : localhost:9117
+    restart: unless-stopped
+
+  deluge:
+    image: lscr.io/linuxserver/deluge:2.2.0
+    container_name: deluge
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=Etc/UTC
+      - DELUGE_LOGLEVEL=error #optional
+    volumes:
+      - /home/engineer/setup/awesome-media-server/jellyfin/config:/config
+      - /home/engineer/setup/awesome-media-server/media:/downloads # bind pour les téléchargements. Utilisé (/downloads) pour le blackhole.
+    ports:
+      - 8112:8112 # Port : localhost:8112
+      - 6881:6881
+      - 6881:6881/udp
+    restart: unless-stopped
+
+  jellyfin:
+    image: linuxserver/jellyfin:10.11.2
+    container_name: jellyfin
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=Europe/Paris
+    ports:
+      - 8096:8096/tcp # Port : localhost:8096
+      - 7359:7359/udp
+    volumes:
+      - /home/engineer/setup/awesome-media-server/jellyfin/config:/config
+      - /home/engineer/setup/awesome-media-server/jellyfin/cache:/cache
+      - type: bind
+        source: /home/engineer/setup/awesome-media-server/media # bind pour les téléchargements. Utilisé (/media) pour le medias.
+        target: /media
+    restart: 'unless-stopped'
+    extra_hosts:
+      - 'host.docker.internal:host-gateway' # permet accès local via docker

@@ -1,0 +1,1 @@
+[{"Type":"IntervalTrigger","IntervalTicks":50000000}]
