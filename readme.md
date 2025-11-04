@@ -46,8 +46,9 @@ Les fichiers de configuration et les médias sont stockés dans :
 
 ## Tips de Joachim
 
-- Pense à regarder les images de config (dans `./config/images`)
+- Pense à regarder les images de config (dans `./config-images`)
 - Lance chaque service 1 à 1
+- Modifie le rafraichissement des répertoires via : `./jellyfin/config/ScheduledTasks`
 - N'oublie pas de :
 
 ```bash
