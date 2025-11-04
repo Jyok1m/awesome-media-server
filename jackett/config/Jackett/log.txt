@@ -272,3 +272,54 @@
 2025-11-03 10:36:34.3792 Info Adding filter indexer ('type:semi-public' indexer) ...
 2025-11-03 10:36:34.4802 Info Jackett startup finished in 1.733 s
 2025-11-03 10:37:11.5451 Info Jackett stopped
+2025-11-03 16:45:22.1617 Info Starting Jackett v0.24.244
+2025-11-03 16:45:22.4836 Info Environment version: 9.0.10 (/app/Jackett/)
+2025-11-03 16:45:22.4914 Info OS version: Unix 6.1.0.37 (64bit OS) (64bit process)
+2025-11-03 16:45:22.4914 Info Jackett variant: CoreLinuxMuslArm64
+2025-11-03 16:45:22.4914 Info File /etc/issue: Welcome to Alpine Linux 3.22
+2025-11-03 16:45:22.4914 Info Running in Docker: Yes (image build: v0.24.244-ls204)
+2025-11-03 16:45:22.4914 Info ThreadPool MaxThreads: 32767 workerThreads, 1000 completionPortThreads
+2025-11-03 16:45:22.4914 Info App config/log directory: /config/Jackett
+2025-11-03 16:45:22.4914 Info Using proxy: Disabled
+2025-11-03 16:45:22.4914 Info Using FlareSolverr: No
+2025-11-03 16:45:22.4954 Info Using HTTP Client: HttpWebClient2
+2025-11-03 16:45:22.4998 Info Loading Native indexers ...
+2025-11-03 16:45:22.5558 Info Loaded 74 Native indexers.
+2025-11-03 16:45:22.5558 Info Loading Cardigann indexers from: /config/cardigann/definitions/, /etc/xdg/cardigan/definitions/, /app/Jackett/Definitions
+2025-11-03 16:45:23.9794 Info Loaded 524 Cardigann indexers.
+2025-11-03 16:45:23.9794 Info Loaded 598 indexers in total
+2025-11-03 16:45:23.9794 Info Adding aggregate indexer ('all' indexer) ...
+2025-11-03 16:45:23.9890 Info Adding filter indexer ('type:public' indexer) ...
+2025-11-03 16:45:23.9890 Info Adding filter indexer ('type:private' indexer) ...
+2025-11-03 16:45:23.9890 Info Adding filter indexer ('type:semi-public' indexer) ...
+2025-11-03 16:45:24.0773 Info Jackett startup finished in 2.091 s
+2025-11-04 08:14:52.1792 Info Checking for updates... Jackett variant: CoreLinuxMuslArm64
+2025-11-04 08:14:52.7450 Info New release found. Current version: v0.24.244 New version: v0.24.247
+2025-11-04 08:14:52.7450 Info Downloading release v0.24.247 It could take a while...
+2025-11-04 08:14:59.3942 Info Starting updater: /run/jackett-temp/JackettUpdate-v0.24.247-638978408984050707/Jackett/JackettUpdater --Path "/app/Jackett" --Type "Console" --Args " --NoRestart" --KillPids "168" --NoRestart
+2025-11-04 08:14:59.3960 Info Updater started process id: 251
+2025-11-04 08:15:00.8729 Info Starting Jackett v0.24.247
+2025-11-04 08:15:01.1138 Info Environment version: 9.0.10 (/app/Jackett/)
+2025-11-04 08:15:01.1171 Info OS version: Unix 6.1.0.37 (64bit OS) (64bit process)
+2025-11-04 08:15:01.1229 Info Jackett variant: CoreLinuxMuslArm64
+2025-11-04 08:15:01.1229 Info File /etc/issue: Welcome to Alpine Linux 3.22
+2025-11-04 08:15:01.1229 Info Running in Docker: Yes (image build: v0.24.244-ls204)
+2025-11-04 08:15:01.1229 Info ThreadPool MaxThreads: 32767 workerThreads, 1000 completionPortThreads
+2025-11-04 08:15:01.1229 Info App config/log directory: /config/Jackett
+2025-11-04 08:15:01.1229 Info Using proxy: Disabled
+2025-11-04 08:15:01.1229 Info Using FlareSolverr: No
+2025-11-04 08:15:01.1229 Info Using HTTP Client: HttpWebClient2
+2025-11-04 08:15:01.1229 Info Loading Native indexers ...
+2025-11-04 08:15:01.1386 Info Loaded 74 Native indexers.
+2025-11-04 08:15:01.1396 Info Loading Cardigann indexers from: /config/cardigann/definitions/, /etc/xdg/cardigan/definitions/, /app/Jackett/Definitions
+2025-11-04 08:15:02.3565 Info Loaded 523 Cardigann indexers.
+2025-11-04 08:15:02.3565 Info Loaded 597 indexers in total
+2025-11-04 08:15:02.3600 Info Adding aggregate indexer ('all' indexer) ...
+2025-11-04 08:15:02.3600 Info Adding filter indexer ('type:public' indexer) ...
+2025-11-04 08:15:02.3600 Info Adding filter indexer ('type:private' indexer) ...
+2025-11-04 08:15:02.3600 Info Adding filter indexer ('type:semi-public' indexer) ...
+2025-11-04 08:15:02.3630 Info Deleting JackettUpdate temp files from /run/jackett-temp/JackettUpdate-v0.24.247-638978408984050707
+2025-11-04 08:15:02.4367 Info Jackett startup finished in 1.712 s
+2025-11-04 09:15:02.4015 Info Checking for updates... Jackett variant: CoreLinuxMuslArm64
+2025-11-04 09:15:03.2072 Info Jackett is already updated. Current version: v0.24.247
+2025-11-04 09:16:39.9127 Info Jackett stopped

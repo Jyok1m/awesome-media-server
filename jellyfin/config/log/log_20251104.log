@@ -1,0 +1,514 @@
+[2025-11-04 00:55:27.481 +01:00] [INF] [19] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 00:55:27.484 +01:00] [INF] [19] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 00:55:27.511 +01:00] [WRN] [19] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 00:55:27.529 +01:00] [WRN] [19] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 00:55:27.579 +01:00] [INF] [19] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 00:55:27.581 +01:00] [INF] [21] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 00:56:33.489 +01:00] [INF] [22] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 00:56:33.490 +01:00] [INF] [22] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 00:56:33.495 +01:00] [WRN] [22] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 00:56:33.503 +01:00] [WRN] [22] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 00:56:33.519 +01:00] [INF] [22] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 00:56:33.549 +01:00] [INF] [24] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 01:44:21.460 +01:00] [INF] [20] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 01:44:21.461 +01:00] [INF] [20] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 01:44:21.467 +01:00] [WRN] [20] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 01:44:21.476 +01:00] [WRN] [20] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 01:44:21.493 +01:00] [INF] [20] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 01:44:21.524 +01:00] [INF] [23] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 02:33:25.357 +01:00] [INF] [22] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 02:33:25.357 +01:00] [INF] [22] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 02:33:25.362 +01:00] [WRN] [22] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 02:33:25.369 +01:00] [WRN] [22] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 02:33:25.387 +01:00] [INF] [22] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 02:33:25.428 +01:00] [INF] [19] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 03:50:29.244 +01:00] [INF] [3] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 03:50:29.244 +01:00] [INF] [3] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 03:50:29.249 +01:00] [WRN] [3] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 03:50:29.257 +01:00] [WRN] [3] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 03:50:29.270 +01:00] [INF] [3] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 03:50:29.299 +01:00] [INF] [7] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 04:54:23.158 +01:00] [INF] [25] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 04:54:23.159 +01:00] [INF] [25] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 04:54:23.165 +01:00] [WRN] [25] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 04:54:23.176 +01:00] [WRN] [25] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 04:54:23.188 +01:00] [INF] [25] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 04:54:23.206 +01:00] [INF] [24] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 05:51:22.886 +01:00] [INF] [21] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 05:51:22.887 +01:00] [INF] [21] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 05:51:22.891 +01:00] [WRN] [21] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 05:51:22.896 +01:00] [WRN] [21] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 05:51:22.908 +01:00] [INF] [21] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 05:51:22.931 +01:00] [INF] [7] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 06:41:29.840 +01:00] [INF] [24] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 06:41:29.841 +01:00] [INF] [24] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 06:41:29.849 +01:00] [WRN] [24] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 06:41:29.858 +01:00] [WRN] [24] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 06:41:29.872 +01:00] [INF] [24] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 06:41:29.899 +01:00] [INF] [12] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 07:09:58.970 +01:00] [INF] [17] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 07:09:58.971 +01:00] [INF] [17] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 07:09:58.975 +01:00] [WRN] [17] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 07:09:58.980 +01:00] [WRN] [17] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 07:09:58.992 +01:00] [INF] [17] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 07:09:59.022 +01:00] [INF] [19] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 07:31:37.611 +01:00] [INF] [20] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 07:31:37.612 +01:00] [INF] [20] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 07:31:37.619 +01:00] [WRN] [20] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 07:31:37.627 +01:00] [WRN] [20] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 07:31:37.641 +01:00] [INF] [20] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 07:31:37.668 +01:00] [INF] [12] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 07:52:11.264 +01:00] [INF] [22] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 07:52:11.265 +01:00] [INF] [22] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 07:52:11.273 +01:00] [WRN] [22] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 07:52:11.281 +01:00] [WRN] [22] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 07:52:11.295 +01:00] [INF] [22] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 07:52:11.323 +01:00] [INF] [19] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 08:14:48.044 +01:00] [INF] [23] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 08:14:48.046 +01:00] [INF] [23] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 08:14:48.057 +01:00] [WRN] [23] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 08:14:48.064 +01:00] [WRN] [23] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 08:14:48.081 +01:00] [INF] [23] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 08:14:48.114 +01:00] [INF] [20] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 08:16:57.107 +01:00] [INF] [7] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 08:16:57.107 +01:00] [INF] [7] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 08:16:57.109 +01:00] [WRN] [7] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 08:16:57.111 +01:00] [WRN] [7] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 08:16:57.116 +01:00] [INF] [7] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 08:16:57.132 +01:00] [INF] [17] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 08:54:14.398 +01:00] [INF] [9] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 08:54:14.400 +01:00] [INF] [9] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 08:54:14.421 +01:00] [WRN] [9] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 08:54:14.428 +01:00] [WRN] [9] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 08:54:14.444 +01:00] [INF] [9] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 08:54:14.489 +01:00] [INF] [20] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:03:28.067 +01:00] [INF] [3] Emby.Server.Implementations.HttpServer.WebSocketManager: WS "192.168.108.1" request
+[2025-11-04 09:03:31.723 +01:00] [INF] [17] Emby.Server.Implementations.HttpServer.WebSocketManager: WS "192.168.108.1" closed
+[2025-11-04 09:03:32.014 +01:00] [INF] [12] Emby.Server.Implementations.HttpServer.WebSocketManager: WS "192.168.108.1" request
+[2025-11-04 09:03:34.175 +01:00] [INF] [25] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:03:34.176 +01:00] [INF] [25] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:03:34.185 +01:00] [WRN] [25] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:03:34.194 +01:00] [WRN] [25] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:03:34.219 +01:00] [INF] [12] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:03:34.218 +01:00] [INF] [25] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:04:40.178 +01:00] [INF] [19] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:04:40.179 +01:00] [INF] [19] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:04:40.187 +01:00] [WRN] [19] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:04:40.199 +01:00] [WRN] [19] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:04:40.218 +01:00] [INF] [19] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:04:40.242 +01:00] [INF] [26] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:04:40.961 +01:00] [INF] [26] Emby.Server.Implementations.HttpServer.WebSocketManager: WS "192.168.108.1" closed
+[2025-11-04 09:05:46.179 +01:00] [INF] [21] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:05:46.181 +01:00] [INF] [21] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:05:46.191 +01:00] [WRN] [21] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:05:46.209 +01:00] [WRN] [21] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:05:46.225 +01:00] [INF] [17] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:05:46.225 +01:00] [INF] [21] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:06:52.183 +01:00] [INF] [20] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:06:52.184 +01:00] [INF] [20] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:06:52.193 +01:00] [WRN] [20] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:06:52.204 +01:00] [WRN] [20] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:06:52.217 +01:00] [INF] [20] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:06:52.252 +01:00] [INF] [9] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:07:58.180 +01:00] [INF] [22] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:07:58.181 +01:00] [INF] [22] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:07:58.188 +01:00] [WRN] [22] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:07:58.200 +01:00] [WRN] [22] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:07:58.218 +01:00] [INF] [22] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:07:58.246 +01:00] [INF] [22] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:09:04.184 +01:00] [INF] [17] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:09:04.184 +01:00] [INF] [17] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:09:04.190 +01:00] [WRN] [17] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:09:04.201 +01:00] [WRN] [17] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:09:04.218 +01:00] [INF] [17] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:09:04.245 +01:00] [INF] [20] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:10:10.185 +01:00] [INF] [19] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:10:10.186 +01:00] [INF] [19] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:10:10.191 +01:00] [WRN] [19] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:10:10.201 +01:00] [WRN] [19] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:10:10.216 +01:00] [INF] [19] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:10:10.244 +01:00] [INF] [22] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:11:16.185 +01:00] [INF] [20] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:11:16.186 +01:00] [INF] [20] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:11:16.190 +01:00] [WRN] [20] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:11:16.197 +01:00] [WRN] [20] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:11:16.206 +01:00] [INF] [20] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:11:16.231 +01:00] [INF] [20] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:12:22.186 +01:00] [INF] [12] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:12:22.186 +01:00] [INF] [12] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:12:22.190 +01:00] [WRN] [12] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:12:22.199 +01:00] [WRN] [12] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:12:22.216 +01:00] [INF] [12] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:12:22.245 +01:00] [INF] [22] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:13:28.191 +01:00] [INF] [23] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:13:28.192 +01:00] [INF] [23] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:13:28.198 +01:00] [WRN] [23] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:13:28.204 +01:00] [WRN] [23] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:13:28.219 +01:00] [INF] [23] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:13:28.250 +01:00] [INF] [21] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:14:34.194 +01:00] [INF] [17] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:14:34.195 +01:00] [INF] [17] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:14:34.201 +01:00] [WRN] [17] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:14:34.210 +01:00] [WRN] [17] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:14:34.224 +01:00] [INF] [17] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:14:34.252 +01:00] [INF] [3] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:14:51.886 +01:00] [INF] [3] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Audio Normalization" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:14:51.886 +01:00] [INF] [12] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Download missing lyrics" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:14:51.906 +01:00] [INF] [3] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Download missing subtitles" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:14:51.926 +01:00] [INF] [3] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Clean Log Directory" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:14:51.943 +01:00] [INF] [12] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Clean Cache Directory" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:14:51.964 +01:00] [INF] [12] Emby.Server.Implementations.ScheduledTasks.Tasks.OptimizeDatabaseTask: Optimizing and vacuuming jellyfin.db...
+[2025-11-04 09:14:51.982 +01:00] [INF] [12] Jellyfin.Database.Providers.Sqlite.SqliteDatabaseProvider: jellyfin.db optimized successfully!
+[2025-11-04 09:14:51.983 +01:00] [INF] [12] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Optimize database" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:14:52.018 +01:00] [INF] [3] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Media Segment Scan" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:14:52.054 +01:00] [INF] [12] Emby.Server.Implementations.Library.LibraryManager: People validation complete
+[2025-11-04 09:14:52.060 +01:00] [WRN] [12] Microsoft.EntityFrameworkCore.Query: The query uses a row limiting operator ('Skip'/'Take') without an 'OrderBy' operator. This may lead to unpredictable results. If the 'Distinct' operator is used after 'OrderBy', then make sure to use the 'OrderBy' operator after 'Distinct' as the ordering would otherwise get erased.
+[2025-11-04 09:14:52.064 +01:00] [INF] [3] Emby.Server.Implementations.ScheduledTasks.TaskManager: "TasksRefreshChannels" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:14:52.094 +01:00] [INF] [12] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Refresh People" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:14:55.059 +01:00] [INF] [12] Jellyfin.LiveTv.Guide.GuideManager: Refreshing guide with 7 days of guide data
+[2025-11-04 09:14:55.070 +01:00] [INF] [12] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Refresh Guide" Completed after 0 minute(s) and 3 seconds
+[2025-11-04 09:15:40.199 +01:00] [INF] [22] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:15:40.201 +01:00] [INF] [22] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:15:40.212 +01:00] [WRN] [22] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:15:40.222 +01:00] [WRN] [22] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:15:40.237 +01:00] [INF] [22] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:15:40.271 +01:00] [INF] [24] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:16:46.201 +01:00] [INF] [12] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:16:46.203 +01:00] [INF] [12] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:16:46.212 +01:00] [WRN] [12] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:16:46.222 +01:00] [WRN] [12] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:16:46.236 +01:00] [INF] [12] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:16:46.270 +01:00] [INF] [3] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:17:52.206 +01:00] [INF] [20] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:17:52.207 +01:00] [INF] [20] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:17:52.214 +01:00] [WRN] [20] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:17:52.223 +01:00] [WRN] [20] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:17:52.237 +01:00] [INF] [20] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:17:52.260 +01:00] [INF] [20] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:18:58.209 +01:00] [INF] [17] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:18:58.210 +01:00] [INF] [17] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:18:58.215 +01:00] [WRN] [17] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:18:58.226 +01:00] [WRN] [17] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:18:58.242 +01:00] [INF] [17] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:18:58.273 +01:00] [INF] [7] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:20:04.215 +01:00] [INF] [22] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:20:04.216 +01:00] [INF] [22] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:20:04.221 +01:00] [WRN] [22] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:20:04.232 +01:00] [WRN] [22] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:20:04.250 +01:00] [INF] [22] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:20:04.278 +01:00] [INF] [9] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:21:10.219 +01:00] [INF] [19] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:21:10.220 +01:00] [INF] [19] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:21:10.225 +01:00] [WRN] [19] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:21:10.235 +01:00] [WRN] [19] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:21:10.251 +01:00] [INF] [19] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:21:10.280 +01:00] [INF] [3] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:22:16.221 +01:00] [INF] [20] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:22:16.222 +01:00] [INF] [20] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:22:16.231 +01:00] [WRN] [20] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:22:16.241 +01:00] [WRN] [20] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:22:16.256 +01:00] [INF] [20] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:22:16.286 +01:00] [INF] [9] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:23:22.224 +01:00] [INF] [22] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:23:22.224 +01:00] [INF] [22] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:23:22.232 +01:00] [WRN] [22] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:23:22.242 +01:00] [WRN] [22] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:23:22.258 +01:00] [INF] [22] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:23:22.282 +01:00] [INF] [3] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:24:28.228 +01:00] [INF] [9] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:24:28.229 +01:00] [INF] [9] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:24:28.234 +01:00] [WRN] [9] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:24:28.245 +01:00] [WRN] [9] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:24:28.264 +01:00] [INF] [9] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:24:28.293 +01:00] [INF] [20] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:25:34.234 +01:00] [INF] [12] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:25:34.236 +01:00] [INF] [12] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:25:34.245 +01:00] [WRN] [12] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:25:34.249 +01:00] [WRN] [12] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:25:34.257 +01:00] [INF] [12] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:25:34.278 +01:00] [INF] [7] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:26:40.237 +01:00] [INF] [3] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:26:40.237 +01:00] [INF] [3] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:26:40.244 +01:00] [WRN] [3] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:26:40.256 +01:00] [WRN] [3] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:26:40.272 +01:00] [INF] [3] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:26:40.277 +01:00] [INF] [24] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:27:46.240 +01:00] [INF] [7] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:27:46.241 +01:00] [INF] [7] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:27:46.245 +01:00] [WRN] [7] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:27:46.252 +01:00] [WRN] [7] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:27:46.263 +01:00] [INF] [7] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:27:46.290 +01:00] [INF] [12] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:28:52.245 +01:00] [INF] [20] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:28:52.246 +01:00] [INF] [20] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:28:52.250 +01:00] [WRN] [20] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:28:52.264 +01:00] [WRN] [20] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:28:52.279 +01:00] [INF] [20] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:28:52.308 +01:00] [INF] [19] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:29:58.251 +01:00] [INF] [9] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:29:58.252 +01:00] [INF] [9] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:29:58.259 +01:00] [WRN] [9] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:29:58.269 +01:00] [WRN] [9] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:29:58.284 +01:00] [INF] [9] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:29:58.313 +01:00] [INF] [12] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:31:04.258 +01:00] [INF] [19] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:31:04.259 +01:00] [INF] [19] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:31:04.265 +01:00] [WRN] [19] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:31:04.274 +01:00] [WRN] [19] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:31:04.293 +01:00] [INF] [19] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:31:04.323 +01:00] [INF] [21] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:32:10.258 +01:00] [INF] [3] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:32:10.259 +01:00] [INF] [3] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:32:10.266 +01:00] [WRN] [3] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:32:10.274 +01:00] [WRN] [3] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:32:10.288 +01:00] [INF] [3] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:32:10.322 +01:00] [INF] [21] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:33:16.262 +01:00] [INF] [17] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:33:16.262 +01:00] [INF] [17] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:33:16.270 +01:00] [WRN] [17] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:33:16.278 +01:00] [WRN] [17] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:33:16.294 +01:00] [INF] [17] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:33:16.323 +01:00] [INF] [12] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:34:22.268 +01:00] [INF] [7] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:34:22.269 +01:00] [INF] [7] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:34:22.275 +01:00] [WRN] [7] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:34:22.282 +01:00] [WRN] [7] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:34:22.296 +01:00] [INF] [7] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:34:22.321 +01:00] [INF] [3] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:35:28.273 +01:00] [INF] [9] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:35:28.273 +01:00] [INF] [9] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:35:28.281 +01:00] [WRN] [9] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:35:28.290 +01:00] [WRN] [9] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:35:28.305 +01:00] [INF] [9] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:35:28.335 +01:00] [INF] [12] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:36:34.277 +01:00] [INF] [7] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:36:34.278 +01:00] [INF] [7] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:36:34.285 +01:00] [WRN] [7] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:36:34.294 +01:00] [WRN] [7] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:36:34.307 +01:00] [INF] [7] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:36:34.333 +01:00] [INF] [20] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:37:40.280 +01:00] [INF] [3] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:37:40.281 +01:00] [INF] [3] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:37:40.287 +01:00] [WRN] [3] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:37:40.294 +01:00] [WRN] [3] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:37:40.310 +01:00] [INF] [3] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:37:40.335 +01:00] [INF] [17] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:38:46.284 +01:00] [INF] [7] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:38:46.286 +01:00] [INF] [7] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:38:46.298 +01:00] [WRN] [7] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:38:46.311 +01:00] [WRN] [7] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:38:46.323 +01:00] [INF] [7] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:38:46.353 +01:00] [INF] [9] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:39:52.286 +01:00] [INF] [12] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:39:52.287 +01:00] [INF] [12] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:39:52.300 +01:00] [WRN] [12] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:39:52.312 +01:00] [WRN] [12] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:39:52.322 +01:00] [INF] [12] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:39:52.359 +01:00] [INF] [17] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:40:58.293 +01:00] [INF] [7] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:40:58.294 +01:00] [INF] [7] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:40:58.302 +01:00] [WRN] [7] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:40:58.317 +01:00] [WRN] [7] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:40:58.328 +01:00] [INF] [7] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:40:58.350 +01:00] [INF] [20] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:42:04.297 +01:00] [INF] [3] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:42:04.298 +01:00] [INF] [3] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:42:04.305 +01:00] [WRN] [3] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:42:04.316 +01:00] [WRN] [3] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:42:04.326 +01:00] [INF] [3] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:42:04.349 +01:00] [INF] [19] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:43:10.299 +01:00] [INF] [9] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:43:10.300 +01:00] [INF] [9] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:43:10.305 +01:00] [WRN] [9] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:43:10.313 +01:00] [WRN] [9] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:43:10.327 +01:00] [INF] [9] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:43:10.342 +01:00] [INF] [20] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:44:16.303 +01:00] [INF] [19] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:44:16.304 +01:00] [INF] [19] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:44:16.308 +01:00] [WRN] [19] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:44:16.319 +01:00] [WRN] [19] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:44:16.335 +01:00] [INF] [19] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:44:16.358 +01:00] [INF] [3] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:45:22.316 +01:00] [INF] [7] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:45:22.319 +01:00] [INF] [7] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:45:22.335 +01:00] [WRN] [7] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:45:22.344 +01:00] [WRN] [7] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:45:22.357 +01:00] [INF] [7] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:45:22.357 +01:00] [INF] [12] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:46:28.320 +01:00] [INF] [3] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:46:28.321 +01:00] [INF] [3] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:46:28.328 +01:00] [WRN] [3] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:46:28.335 +01:00] [WRN] [3] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:46:28.351 +01:00] [INF] [3] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:46:28.366 +01:00] [INF] [17] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:47:34.325 +01:00] [INF] [20] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:47:34.325 +01:00] [INF] [20] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:47:34.329 +01:00] [WRN] [20] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:47:34.334 +01:00] [WRN] [20] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:47:34.347 +01:00] [INF] [20] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:47:34.370 +01:00] [INF] [7] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:48:40.329 +01:00] [INF] [19] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:48:40.330 +01:00] [INF] [19] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:48:40.335 +01:00] [WRN] [19] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:48:40.342 +01:00] [WRN] [19] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:48:40.359 +01:00] [INF] [19] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:48:40.384 +01:00] [INF] [17] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:49:46.334 +01:00] [INF] [12] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:49:46.336 +01:00] [INF] [12] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:49:46.343 +01:00] [WRN] [12] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:49:46.352 +01:00] [WRN] [12] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:49:46.367 +01:00] [INF] [12] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:49:46.395 +01:00] [INF] [7] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:50:52.339 +01:00] [INF] [3] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:50:52.340 +01:00] [INF] [3] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:50:52.348 +01:00] [WRN] [3] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:50:52.360 +01:00] [WRN] [3] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:50:52.377 +01:00] [INF] [3] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:50:52.399 +01:00] [INF] [19] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:51:58.345 +01:00] [INF] [20] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:51:58.346 +01:00] [INF] [20] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:51:58.353 +01:00] [WRN] [20] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:51:58.362 +01:00] [WRN] [20] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:51:58.375 +01:00] [INF] [20] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:51:58.401 +01:00] [INF] [7] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:53:04.352 +01:00] [INF] [19] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:53:04.356 +01:00] [INF] [19] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:53:04.370 +01:00] [WRN] [19] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:53:04.378 +01:00] [WRN] [19] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:53:04.392 +01:00] [INF] [19] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:53:04.419 +01:00] [INF] [17] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:54:10.357 +01:00] [INF] [12] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:54:10.358 +01:00] [INF] [12] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:54:10.365 +01:00] [WRN] [12] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:54:10.372 +01:00] [WRN] [12] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:54:10.382 +01:00] [INF] [12] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:54:10.408 +01:00] [INF] [7] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:55:16.361 +01:00] [INF] [3] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:55:16.361 +01:00] [INF] [3] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:55:16.368 +01:00] [WRN] [3] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:55:16.378 +01:00] [WRN] [3] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:55:16.395 +01:00] [INF] [3] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:55:16.421 +01:00] [INF] [19] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:56:22.364 +01:00] [INF] [7] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:56:22.365 +01:00] [INF] [7] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:56:22.369 +01:00] [WRN] [7] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:56:22.376 +01:00] [WRN] [7] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:56:22.389 +01:00] [INF] [7] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:56:22.415 +01:00] [INF] [12] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:57:28.369 +01:00] [INF] [20] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:57:28.371 +01:00] [INF] [20] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:57:28.377 +01:00] [WRN] [20] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:57:28.389 +01:00] [WRN] [20] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:57:28.403 +01:00] [INF] [20] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:57:28.430 +01:00] [INF] [17] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:58:34.374 +01:00] [INF] [12] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:58:34.375 +01:00] [INF] [12] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:58:34.386 +01:00] [WRN] [12] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:58:34.394 +01:00] [WRN] [12] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:58:34.409 +01:00] [INF] [12] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:58:34.438 +01:00] [INF] [7] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 09:59:40.378 +01:00] [INF] [3] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 09:59:40.378 +01:00] [INF] [3] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 09:59:40.385 +01:00] [WRN] [3] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:59:40.393 +01:00] [WRN] [3] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 09:59:40.408 +01:00] [INF] [3] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 09:59:40.435 +01:00] [INF] [17] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 10:00:46.386 +01:00] [INF] [12] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 10:00:46.387 +01:00] [INF] [12] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 10:00:46.394 +01:00] [WRN] [12] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 10:00:46.402 +01:00] [WRN] [12] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 10:00:46.413 +01:00] [INF] [12] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 10:00:46.444 +01:00] [INF] [7] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 10:01:52.393 +01:00] [INF] [17] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 10:01:52.393 +01:00] [INF] [17] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 10:01:52.399 +01:00] [WRN] [17] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 10:01:52.406 +01:00] [WRN] [17] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 10:01:52.420 +01:00] [INF] [17] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 10:01:52.450 +01:00] [INF] [3] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 10:02:58.397 +01:00] [INF] [20] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 10:02:58.398 +01:00] [INF] [20] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 10:02:58.405 +01:00] [WRN] [20] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 10:02:58.412 +01:00] [WRN] [20] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 10:02:58.426 +01:00] [INF] [20] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 10:02:58.455 +01:00] [INF] [9] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 10:04:04.399 +01:00] [INF] [3] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 10:04:04.400 +01:00] [INF] [3] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 10:04:04.406 +01:00] [WRN] [3] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 10:04:04.416 +01:00] [WRN] [3] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 10:04:04.430 +01:00] [INF] [3] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 10:04:04.459 +01:00] [INF] [19] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 10:05:10.407 +01:00] [INF] [20] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 10:05:10.408 +01:00] [INF] [20] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 10:05:10.414 +01:00] [WRN] [20] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 10:05:10.422 +01:00] [WRN] [20] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 10:05:10.435 +01:00] [INF] [20] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 10:05:10.464 +01:00] [INF] [9] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 10:06:16.410 +01:00] [INF] [12] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 10:06:16.410 +01:00] [INF] [12] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 10:06:16.415 +01:00] [WRN] [12] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 10:06:16.421 +01:00] [WRN] [12] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 10:06:16.432 +01:00] [INF] [12] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 10:06:16.459 +01:00] [INF] [7] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 10:07:22.418 +01:00] [INF] [9] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 10:07:22.419 +01:00] [INF] [9] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 10:07:22.426 +01:00] [WRN] [9] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 10:07:22.435 +01:00] [WRN] [9] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 10:07:22.447 +01:00] [INF] [9] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 10:07:22.477 +01:00] [INF] [3] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 10:08:28.420 +01:00] [INF] [17] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 10:08:28.420 +01:00] [INF] [17] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 10:08:28.426 +01:00] [WRN] [17] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 10:08:28.436 +01:00] [WRN] [17] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 10:08:28.455 +01:00] [INF] [17] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 10:08:28.479 +01:00] [INF] [19] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 10:09:34.424 +01:00] [INF] [9] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 10:09:34.425 +01:00] [INF] [9] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 10:09:34.429 +01:00] [WRN] [9] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 10:09:34.434 +01:00] [WRN] [9] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 10:09:34.445 +01:00] [INF] [9] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 10:09:34.477 +01:00] [INF] [20] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 10:10:40.434 +01:00] [INF] [7] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 10:10:40.438 +01:00] [INF] [7] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 10:10:40.458 +01:00] [WRN] [7] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 10:10:40.461 +01:00] [WRN] [7] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 10:10:40.477 +01:00] [INF] [12] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 10:10:40.477 +01:00] [INF] [7] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 10:11:46.442 +01:00] [INF] [20] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 10:11:46.443 +01:00] [INF] [20] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 10:11:46.453 +01:00] [WRN] [20] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 10:11:46.460 +01:00] [WRN] [20] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 10:11:46.472 +01:00] [INF] [20] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 10:11:46.507 +01:00] [INF] [9] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 10:12:52.444 +01:00] [INF] [3] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 10:12:52.445 +01:00] [INF] [3] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 10:12:52.451 +01:00] [WRN] [3] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 10:12:52.458 +01:00] [WRN] [3] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 10:12:52.471 +01:00] [INF] [3] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 10:12:52.494 +01:00] [INF] [19] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 10:13:58.452 +01:00] [INF] [20] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 10:13:58.456 +01:00] [INF] [20] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 10:13:58.476 +01:00] [WRN] [20] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 10:13:58.483 +01:00] [WRN] [20] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 10:13:58.497 +01:00] [INF] [20] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 10:13:58.539 +01:00] [INF] [9] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 10:14:56.049 +01:00] [INF] [21] Jellyfin.LiveTv.Guide.GuideManager: Refreshing guide with 7 days of guide data
+[2025-11-04 10:14:56.057 +01:00] [INF] [21] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Refresh Guide" Completed after 0 minute(s) and 3 seconds
+[2025-11-04 10:15:04.452 +01:00] [INF] [21] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 10:15:04.453 +01:00] [INF] [21] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 10:15:04.459 +01:00] [WRN] [21] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 10:15:04.466 +01:00] [WRN] [21] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 10:15:04.477 +01:00] [INF] [21] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 10:15:04.493 +01:00] [INF] [17] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 10:16:10.457 +01:00] [INF] [20] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 10:16:10.458 +01:00] [INF] [20] Emby.Server.Implementations.Library.LibraryManager: Validating media library
+[2025-11-04 10:16:10.464 +01:00] [WRN] [20] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 10:16:10.472 +01:00] [WRN] [20] MediaBrowser.Controller.Entities.BaseItem: Library folder "/config/data/data/playlists" is inaccessible or empty, skipping
+[2025-11-04 10:16:10.486 +01:00] [INF] [20] Emby.Server.Implementations.ScheduledTasks.TaskManager: "Scan Media Library" Completed after 0 minute(s) and 0 seconds
+[2025-11-04 10:16:10.507 +01:00] [INF] [3] Emby.Server.Implementations.IO.LibraryMonitor: Watching directory "/media"
+[2025-11-04 10:16:39.887 +01:00] [INF] [12] Emby.Server.Implementations.Session.SessionManager: Sending shutdown notifications
+[2025-11-04 10:16:39.901 +01:00] [INF] [3] Main: Running query planner optimizations in the database... This might take a while
+[2025-11-04 10:16:39.927 +01:00] [INF] [3] Emby.Server.Implementations.IO.LibraryMonitor: Stopping directory watching for path "/media"
+[2025-11-04 10:16:39.929 +01:00] [INF] [3] Emby.Server.Implementations.ApplicationHost: Disposing "CoreAppHost"
+[2025-11-04 10:16:39.930 +01:00] [INF] [3] Emby.Server.Implementations.ApplicationHost: Disposing "MusicBrainzArtistProvider"
+[2025-11-04 10:16:39.930 +01:00] [INF] [3] Emby.Server.Implementations.ApplicationHost: Disposing "MusicBrainzAlbumProvider"
+[2025-11-04 10:16:39.930 +01:00] [INF] [3] Emby.Server.Implementations.ApplicationHost: Disposing "PluginManager"

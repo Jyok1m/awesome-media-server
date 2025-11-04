@@ -1,1 +1,1 @@
-[{"Type":"IntervalTrigger","IntervalTicks":50000000}]
+[{"Type":"IntervalTrigger","IntervalTicks":50000000},{"Type":"StartupTrigger"}]
